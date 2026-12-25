@@ -2,6 +2,9 @@
 
 **Sales analytics and automated reporting for a fictional multi-region store.**
 
+> **Portfolio project.** Uses synthetic data only; not a company deployment.  
+> **Portfolio case study:** [elhussieny.site/#salespulse](https://elhussieny.site/#salespulse)
+
 SalesPulse is an end-to-end analytics portfolio project built around a reproducible dataset, a
 validated SQLite ingestion pipeline, reusable SQL analytics, a Streamlit dashboard, and scheduled-style
 Excel/CSV reporting. Every number shown in this repository comes from the included synthetic data.
